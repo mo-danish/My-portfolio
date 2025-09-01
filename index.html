@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Portfolio of Mohd Danish - Frontend Developer skilled in HTML, CSS, JavaScript. Projects, achievements, and contact.">
+  <meta name="keywords" content="Frontend Developer, Web Developer, HTML, CSS, JavaScript, Portfolio">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <a href="#" class="logo">My Portfolio</a>
+    <i class='bx bx-menu' id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home" style="--i:1;" class="active">Home</a>
+      <a href="#about" style="--i:2;">About</a>
+      <a href="#skills" style="--i:3;">Skills</a>
+      <a href="#projects" style="--i:4;">Projects</a>
+      <a href="#achievements" style="--i:5;">Achievements</a>
+      <a href="#contact" style="--i:6;">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Home Section ===== -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h3>Hello, It's me</h3>
+      <h1>Mohd Danish</h1>
+      <h3>And I'm a <span>Frontend Developer</span></h3>
+      <p>
+        Hi, I’m <strong>Mohd Danish</strong>, a passionate Web Developer with skills in 
+        <strong>HTML, CSS, and JavaScript</strong>. I love creating clean, responsive, 
+        and user-friendly websites that bring ideas to life. I am always excited 
+        to learn new technologies and improve my coding skills. 
+        My goal is to become a professional developer and build projects that 
+        make a real impact.
+      </p>
+      <div class="social-media">
+        <a href="https://www.facebook.com/MD Danish" style="--i:7;"><i class='bx bxl-facebook'></i></a>
+        <a href="https://www.instagram.com/md_d4nish_" style="--i:8;"><i class='bx bxl-instagram'></i></a>
+        <a href="https://www.linkedin.com/in/mo-danish-a24b52328/" style="--i:9;"><i class='bx bxl-linkedin'></i></a>
+        <a href="" style="--i:10;"><i class='bx bxl-gmail'></i></a>
+    </div>
+      <a href="cv.pdf" download class="btn">Download CV</a>
+
+  </div>
+    <div class="home-img">
+      <img src="my.jpg" alt="Mohd Danish - Frontend Developer">
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="about">
+    <h2 class="heading">About <span>Me</span></h2>
+    <p>
+      I am a Frontend Developer who enjoys building modern, responsive, 
+      and interactive websites. With a solid foundation in web technologies, 
+      I aim to contribute to projects that deliver value and innovation. 
+      Outside of coding, I enjoy exploring new tools and technologies to 
+      stay ahead in this fast-growing tech world.
+    </p>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+    <div class="skills-content">
+      <div class="skill-box">
+        <h3>HTML</h3>
+        <p>Proficient in building structured, semantic, and accessible websites.</p>
+      </div>
+      <div class="skill-box">
+        <h3>CSS</h3>
+        <p>Experienced with responsive design, animations, and modern layouts (Flexbox & Grid).</p>
+      </div>
+      <div class="skill-box">
+        <h3>JavaScript</h3>
+        <p>Skilled in DOM manipulation, ES6 features, and interactive UI development.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+    <div class="project-list">
+      <div class="project-box">
+        <h3>Amazon clone</h3>
+        <p>A front-end clone of Amazon built using HTML, CSS with responsive design.</p>
+        <a href="https://github.com/mo-danish/Amazon-clone" target="_blank">View Project</a>
+      </div>
+      <div class="project-box">
+        <h3>Analog-watch</h3>
+        <p>A real-time model of the solar system using HTML, CSS & JavaScript.</p>
+        <a href="https://github.com/mo-danish/Analog-watch" target="_blank">View Project</a>
+      </div>
+      <div class="project-box">
+        <h3>Calculator</h3>
+        <p>A real-time model of the solar system using HTML, CSS & JavaScript.</p>
+        <a href="https://github.com/mo-danish/Calculator" target="_blank">View Live</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Achievements Section ===== -->
+  <section id="achievements" class="achievements">
+    <h2 class="heading">My <span>Achievements</span></h2>
+    <ul class="achievement-list">
+      <li>✔ Completed 20+ personal and academic projects.</li>
+      <li>✔ Consistently learning and upskilling in web technologies.</li>
+      <li>✔ Built a responsive portfolio with modern design & animations.</li>
+    </ul>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact" class="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>© 2025 Mohd Danish | All Rights Reserved</p>
+    <div class="social-media">
+      <a href="https://www.facebook.com/MD Danish" target="_blank"><i class='bx bxl-facebook'></i></a>
+      <a href="https://www.instagram.com/md_d4nish_" target="_blank"><i class='bx bxl-instagram'></i></a>
+      <a href="https://www.linkedin.com/in/mo-danish-a24b52328/"><i class='bx bxl-linkedin'></i></a>
+      <a href="mailto:mddanish7668125@gmail.com"><i class='bx bxl-gmail'></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
